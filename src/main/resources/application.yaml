@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: poc-redis-cache
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      timeout: 2000ms # prevent thread blocking
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/poc_postgres
+    username: dev
+    password: password
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10 # connection pooling
+      connection-timeout: 3000
+
+  jpa:
+    hibernate:
+      ddl-auto: update # fine for POC only. set to validate for projects
+    show-sql: true # for local debugging only. set to false for production
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect

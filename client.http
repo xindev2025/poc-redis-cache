@@ -1,0 +1,6 @@
+@baseURL = http://localhost:8080/api
+
+###
+# change user id based on your generated db id
+GET {{baseURL}}/users/da52d14a-24e8-4b0b-8a86-1f4c0d159c86
+Content-Type: application/json
